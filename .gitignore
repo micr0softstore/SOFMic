@@ -1,0 +1,4 @@
+build/
+firmware/
+MacKernelSDK
+.DS_Store
